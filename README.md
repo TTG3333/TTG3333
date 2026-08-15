@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Simon 👋
 
-<!--
-**TTG3333/TTG3333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a fourth-year **Software Engineering** student at **McGill University** based in Montreal, Canada. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+
+* **Languages:** Python, JavaScript, Java, C, HTML/CSS
+* **Frameworks & Libraries:** React, Flask, Pygame
+* **Platforms & Tools:** Android Development, Git
+
+---
+
+### 🚀 Featured Projects
+
+* **[Vessel](https://github.com/TTG3333/vessel)** `C` *(Work in Progress)*  
+  A minimalist, HTTP 1.1-compliant web server engineered to serve static assets and handle custom URL routing/redirects.
+
+* **[Pedal to the Metal](https://github.com/eoin-cr/PedalToTheMetal)** `Java` `Android SDK`  
+  An Android application that analyzes real-time accelerometer telemetry to infer user mood and curate dynamic music playlists.
+
+* **[Game of Hex](https://github.com/SuperZooper3/Game-of-Hex)** `Python` `Pygame`  
+  A variation of Conway’s Game of Life adapted to a hexagonal grid coordinate system.
+
+* **[Spanish Verb Practice](https://github.com/TTG3333/spanishverbpractice)** `JavaScript`  
+  An interactive web application designed for drilling and mastering irregular Spanish verb conjugations.
+
+* **[GrowyGardens](https://github.com/SuperZooper3/GrowyGardens)** `Python`  
+  A garden simulation game developed within a time-constrained hackathon setting.
